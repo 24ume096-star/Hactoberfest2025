@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Untitled Document</title>
+    <meta name="description" content="Describe this page">
+    <style>@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Playwrite+US+Modern:wght@100..400&display=swap');
+
+
+
+.left{
+    width:25vw;
+    
+    
+    padding:10px 10px 0px 10px
+
+}
+.right{
+    width:75vw;
+}
+/* .home{
+    height:20%;
+}
+.library{
+    height: 80%;;
+} */
+ .home ul li{
+    width: 34px;
+    display:flex;
+    padding:14px;
+    gap:20px;
+    
+    
+ }
+ .home ul{
+    
+    
+
+ }
+ *{
+    margin:0;
+    padding:0;
+    font-family: "Playwrite US Modern", cursive;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+
+ }
+ 
+ .logo{
+    padding: 14px;
+ }
+.heading{ 
+    width: 100%;
+    display:flex;
+    
+    align-items: center;
+    font-size: 15px;
+    justify-content: space-around;
+
+    
+
+}
+.heading img{
+    width:34px;
+
+}
+.ram{
+    position:relative;
+    left:-20px;
+}
+.footer{
+    display:flex;
+    font-size:10px;
+    position:absolute;
+    bottom: 0;
+}
+.library{
+    min-height: 50vh;
+    position: relative;
+}
+.navbar{
+   justify-content: space-around;
+   position: relative;
+}
+.signup {
+  background: linear-gradient(145deg, #d3d3d3, #a9a9a9); /* Light to dark grey gradient */
+  border: none;
+  color: #fff;
+  padding: 6px 19px;
+  font-size: 10px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+  position:relative;
+  left:375px;
+}
+
+.signup:hover {
+  background: linear-gradient(145deg, #a9a9a9, #d3d3d3); /* Reverse the gradient on hover */
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px) scale(1.2);
+  
+}
+
+.signup.active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+.np{
+    position:absolute;
+    left:10px;
+}
+a{
+    color:grey;
+}
+.acb{
+    height:25vh;
+    width:25vh;
+    display:flex;
+    background-color: #121212;
+    padding:10px;
+    margin:4px;
+    color:beige;
+    border-radius:10px;
+    
+    
+
+    
+
+}
+.art{
+    display:flex;
+    
+    overflow:hidden;
+    position:relative;
+}
+.slider-track {
+      display: flex;
+      transition: transform 0.3s ease;
+      cursor:grab;
+    }
+.reveal-circle{
+    position:absolute;
+    border-radius:50%;
+    transform: scale(0);
+    background-color: var(--target-color, red);
+    animation: reveal 0.8s ease-out forwards;
+    pointer-events: none;
+    z-index: 999;
+}
+@keyframes     reveal{
+    to{
+         transform:scale(10);
+        opacity:1;
+
+    }
+
+    
+}
+body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: #e62727;
+      position: relative;
+      z-index: 1;
+
+}
+.flex{
+    display:flex;
+
+}
+.border{
+    border:4px solid black;
+    margin:3px;
+}
+.invert{
+    filter:invert(1);
+}
+.bggb{
+    background-color: black;
+    color:beige;
+}
+.bggg{
+    background-color: #121212;
+    color:beige;
+}
+.rounded{
+    border-radius: 10px;
+
+}
+.m{ margin:4px;
+
+}
+.p1{
+    padding:10px;
+}</style>
+    <link rel="stylesheet" href="utility.css">
+
+
+
+
+</head>
+
+<body>
+    <div class="container bggb flex">
+        <div class="left ">
+
+            <div class="home rounded m p1 bggg">
+                <div class="logo"><img class="invert" src="clone.svg">s</div>
+                <ul class="ul">
+                    <li><img class="invert" src="p.svg">home</li>
+                    <li><img class="invert" src="s.svg">search</li>
+                </ul>
+            </div>
+            <div class="library m p1 rounded bggg">
+                <div class="heading">
+                    <img class="invert ram" src="p.svg">
+                    <h2>
+                        your library
+                    </h2>
+
+                </div>
+                <div class="footer">
+
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/">
+                            <span>Legal</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/safetyandprivacy/">
+                            <span>Safety & Privacy Center</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/privacy-policy/">
+                            <span>Privacy Policy</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/cookies-policy/">
+                            <span>Cookies</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3">
+                            <span>About Ads</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/accessibility/">
+                            <span>Accessibility</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+        <div class="right  p1">
+            <div class="navbar rounded bggg m p1 flex">
+
+                <div class="np">><</div>
+                <div>
+                            <span><button class="signup">Sign Up</button></span>
+                            <span><button class="signup">Log In</button></span>
+                </div>
+                
+            </div>
+            <div class="art ">
+              <div class="slider-track">
+                <div class="acb">
+                    <img class="thumbnail " src="">
+                    <div class="songname"></div>
+                    
+                </div>
+                </div>
+            </div>
+        </div>
+        <script src="spotify.js" >function greet(){
+    let ay=document.createElement("div")
+    ay.className="acb"
+    
+    let p=document.querySelector(".acb")
+    
+
+    document.querySelector(".slider-track").append(ay)
+      ay.innerHTML=p.innerHTML
+
+
+
+
+}
+greet()
+greet()
+greet()
+greet()
+greet()
+greet()
+ const track = document.querySelector('.slider-track');
+const container = document.querySelector('.art');
+const boxes = document.querySelectorAll('.acb');
+
+    let isDragging = false;
+    let startX = 0;
+    let currentTranslate = 0;
+    let prevTranslate = 0;
+    let animationID;
+
+    container.addEventListener('mousedown', dragStart);
+    container.addEventListener('touchstart', dragStart);
+    container.addEventListener('mouseup', dragEnd);
+    container.addEventListener('mouseleave', dragEnd);
+    container.addEventListener('touchend', dragEnd);
+    container.addEventListener('mousemove', dragAction);
+    container.addEventListener('touchmove', dragAction);
+
+    function dragStart(e) {
+      isDragging = true;
+      startX = getPositionX(e);
+      animationID = requestAnimationFrame(animation);
+      container.style.cursor = 'grabbing';
+    }
+
+    function dragEnd() {
+      isDragging = false;
+      prevTranslate = currentTranslate;
+      cancelAnimationFrame(animationID);
+      container.style.cursor = 'grab';
+      snapToBox();
+    }
+
+    function dragAction(e) {
+      if (!isDragging) return;
+      const currentPosition = getPositionX(e);
+      const diff = currentPosition - startX;
+      currentTranslate = prevTranslate + diff;
+    }
+
+    function getPositionX(e) {
+      return e.type.includes('mouse') ? e.pageX : e.touches[0].clientX;
+    }
+
+    function animation() {
+      setSliderPosition();
+      if (isDragging) requestAnimationFrame(animation);
+    }
+
+    function setSliderPosition() {
+      track.style.transform = `translateX(${currentTranslate}px)`;
+    }
+
+    function snapToBox() {
+      const boxWidth = boxes[0].offsetWidth + 20; // box width + margin
+      const maxTranslate = 0;
+      const minTranslate = -(boxWidth * (boxes.length - 1));
+      let snappedIndex = Math.round(-currentTranslate / boxWidth);
+      snappedIndex = Math.max(0, Math.min(snappedIndex, boxes.length - 1));
+      currentTranslate = -snappedIndex * boxWidth;
+      prevTranslate = currentTranslate;
+      setSliderPosition();
+    }
+  
+ // Wait for the DOM to load before attaching the listener
+
+</script>
+
+</body>
+
+</html>
